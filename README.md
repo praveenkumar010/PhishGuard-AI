@@ -1,1 +1,1 @@
-# --PhishGuard-AI
+# PhishGuard-AI
